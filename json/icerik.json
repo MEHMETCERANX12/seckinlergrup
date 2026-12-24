@@ -279,7 +279,8 @@
         "url": "https://csgb.gov.tr/poco-pages/asgari-ucret/"
       }
     ],
-    "sira": 11
+    "sira": 11,
+    "id": "a7k"
   },
   {
     "baslik": "Devlet Memurlarının Zam ve Tazminatlarına İlişkin Düzenleme 2027 Yılında da Uygulanacak",
@@ -476,7 +477,8 @@
         "url": "https://www.mevzuat.gov.tr/MevzuatMetin/5.5.657.pdf"
       }
     ],
-    "sira": 10
+    "sira": 10,
+    "id": "p8g"
   },
   {
     "baslik": "Kamu Teşebbüslerinde 2027 Yılı İstihdam ve Fazla Çalışma Esasları Belirlendi",
@@ -829,7 +831,8 @@
         "url": null
       }
     ],
-    "sira": 9
+    "sira": 9,
+    "id": "l9i"
   },
   {
     "baslik": "2027 Yılı Asgari Ücreti Belirlendi: Net 36.521,10 TL",
@@ -1059,7 +1062,8 @@
       }
     ],
     "guncellikNotu": "24.12.2026 itibarıyla Bakanlığın açıklaması ve ücret hesaplama tablosu doğrulanmıştır. Asgari Ücret Tespit Komisyonunun 2027 yılına ilişkin kararının Resmî Gazete'de yayımlandığı henüz doğrulanamamıştır.",
-    "sira": 8
+    "sira": 8,
+    "id": "p05"
   },
   {
     "baslik": "Basın Çalışanlarının İstihdam Şartları Yeniden Düzenlendi",
@@ -1360,7 +1364,8 @@
         "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.5953.pdf"
       }
     ],
-    "sira": 7
+    "sira": 7,
+    "id": "cht"
   },
   {
     "baslik": "Kadın, Genç ve Mesleki Belge Sahiplerine Yönelik İstihdam Teşviki 2028 Yılı Sonuna Kadar Uzatıldı",
@@ -1701,7 +1706,8 @@
         "url": null
       }
     ],
-    "sira": 6
+    "sira": 6,
+    "id": "8ao"
   },
   {
     "baslik": "2017 Yılı Öncesine Ait Genel Sağlık Sigortası Prim Borçları Siliniyor",
@@ -1968,7 +1974,8 @@
         "url": null
       }
     ],
-    "sira": 5
+    "sira": 5,
+    "id": "nbi"
   },
   {
     "baslik": "2027 Yılında Uygulanacak İdari Para Cezalarına Esas Yeniden Değerleme Oranı %27,83 Olarak Belirlendi",
@@ -2276,7 +2283,8 @@
       }
     ],
     "guncellikNotu": "24 Aralık 2026 itibarıyla Çalışma ve Sosyal Güvenlik Bakanlığının 6331 sayılı Kanuna ilişkin idari para cezaları sayfasında 2027 yılına ait resmî ceza cetveli henüz yayımlanmamıştır. Yukarıdaki örnek hesaplamalar bilgilendirme amaçlıdır.",
-    "sira": 4
+    "sira": 4,
+    "id": "3m3"
   },
   {
     "baslik": "Hibrit Çalışma Modeline Yasal Düzenleme Getirildi",
@@ -2520,7 +2528,8 @@
         "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4857.htm"
       }
     ],
-    "sira": 3
+    "sira": 3,
+    "id": "cju"
   },
   {
     "baslik": "Kıdem Tazminatı Tavanı 73.729,87 TL’ye Yükseltildi",
@@ -2719,7 +2728,8 @@
         "url": "https://www.csgb.gov.tr/sikca-sorulan-sorular/calisma-genel-mudurlugu/%C4%B1s-kanunu"
       }
     ],
-    "sira": 2
+    "sira": 2,
+    "id": "0bb"
   },
   {
     "baslik": "Doğum İzni 24 Haftaya, Babalık İzni 10 Güne Çıkarıldı",
@@ -2980,6 +2990,7 @@
         "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.htm"
       }
     ],
-    "sira": 1
+    "sira": 1,
+    "id": "i8f"
   }
 ]
