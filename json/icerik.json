@@ -1030,17 +1030,89 @@
         "metin": "İşverenlerin 1 Ocak 2027 tarihinden itibaren ücret bordrolarını, personel maliyetlerini ve asgari ücrete bağlı diğer hesaplamalarını yeni tutarlar doğrultusunda güncellemeleri gerekmektedir."
       },
       {
-        "tur": "baslik",
-        "duzey": 2,
-        "metin": "İş Sağlığı ve Güvenliği Açısından Değerlendirme"
-      },
-      {
         "tur": "paragraf",
         "metin": "Asgari ücret artışı, iş sağlığı ve güvenliği hizmetlerinde görev alan personelin istihdam maliyetlerini ve işletmelerin personel bütçelerini de etkileyecektir. İşverenlerin artan işletme maliyetleri nedeniyle iş sağlığı ve güvenliği hizmetlerinde, çalışanların sağlık gözetiminde, eğitimlerinde, kişisel koruyucu donanım temininde ve alınması gereken koruyucu tedbirlerde kısıtlamaya gitmemeleri önem taşımaktadır."
       },
       {
         "tur": "paragraf",
         "metin": "Asgari ücret artışı, tek başına iş sağlığı ve güvenliği hizmetlerine ilişkin yasal yükümlülükleri değiştirmemektedir."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Son 10 Yılda Asgari Ücret (2018–2027)",
+        "konum": "son"
+      },
+      {
+        "tur": "tablo",
+        "sutunlar": [
+          "Yürürlük tarihleri",
+          "Aylık net ücret",
+          "Aylık brüt ücret"
+        ],
+        "satirlar": [
+          [
+            "01.01.2027 – 31.12.2027",
+            "36.521,10 TL",
+            "42.966,00 TL"
+          ],
+          [
+            "01.01.2026 – 31.12.2026",
+            "28.075,50 TL",
+            "33.030,00 TL"
+          ],
+          [
+            "01.01.2025 – 31.12.2025",
+            "22.104,67 TL",
+            "26.005,50 TL"
+          ],
+          [
+            "01.01.2024 – 31.12.2024",
+            "17.002,12 TL",
+            "20.002,50 TL"
+          ],
+          [
+            "01.07.2023 – 31.12.2023",
+            "11.402,32 TL",
+            "13.414,50 TL"
+          ],
+          [
+            "01.01.2023 – 30.06.2023",
+            "8.506,80 TL",
+            "10.008,00 TL"
+          ],
+          [
+            "01.07.2022 – 31.12.2022",
+            "5.500,35 TL",
+            "6.471,00 TL"
+          ],
+          [
+            "01.01.2022 – 30.06.2022",
+            "4.253,40 TL",
+            "5.004,00 TL"
+          ],
+          [
+            "01.01.2021 – 31.12.2021",
+            "2.825,90 TL",
+            "3.577,50 TL"
+          ],
+          [
+            "01.01.2020 – 31.12.2020",
+            "2.324,71 TL",
+            "2.943,00 TL"
+          ],
+          [
+            "01.01.2019 – 31.12.2019",
+            "2.020,90 TL",
+            "2.558,40 TL"
+          ],
+          [
+            "01.01.2018 – 31.12.2018",
+            "1.603,12 TL",
+            "2.029,50 TL"
+          ]
+        ],
+        "konum": "son"
       }
     ],
     "kaynaklar": [
@@ -1059,6 +1131,14 @@
       {
         "ad": "4857 Sayılı İş Kanunu",
         "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4857.htm"
+      },
+      {
+        "ad": "Çalışma ve Sosyal Güvenlik Bakanlığı – Yıllar İtibarıyla Net ve Brüt Asgari Ücretler (PDF)",
+        "url": "https://www.csgb.gov.tr/Media/t2qlvwrg/asgari-%C3%BCcret-net-br%C3%BCt-i%C5%9Fverene-maliyet.pdf"
+      },
+      {
+        "ad": "2026 Yılı Asgari Ücret Hesaplama Tablosu (PDF)",
+        "url": "https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf"
       }
     ],
     "guncellikNotu": "24.12.2026 itibarıyla Bakanlığın açıklaması ve ücret hesaplama tablosu doğrulanmıştır. Asgari Ücret Tespit Komisyonunun 2027 yılına ilişkin kararının Resmî Gazete'de yayımlandığı henüz doğrulanamamıştır.",
