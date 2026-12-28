@@ -1,5 +1,439 @@
 [
   {
+    "baslik": "İş Sağlığı ve Güvenliğinde Yeni Dönem: 2027–2031 Ulusal İSG Politika Belgesi Yayımlandı",
+    "tarih": "2026-12-28",
+    "bilgiler": [
+      {
+        "etiket": "Resmî Gazete Sayı",
+        "deger": "33474"
+      },
+      {
+        "etiket": "Cumhurbaşkanlığı Genelgesi",
+        "deger": "2026/17"
+      }
+    ],
+    "icerik": [
+      {
+        "tur": "paragraf",
+        "metin": "Türkiye'nin önümüzdeki beş yıllık iş sağlığı ve güvenliği stratejisini belirleyen IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027–2031) yayımlandı."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Çalışma ve Sosyal Güvenlik Bakanlığı koordinasyonunda hazırlanan belge; 6331 sayılı İş Sağlığı ve Güvenliği Kanunu'nun yeniden değerlendirilmesinden İSG hizmet modellerine, işyeri denetimlerinden meslek hastalıklarının tespitine, yangın güvenliğinden iş ekipmanlarının periyodik kontrollerine kadar birçok alanda önemli çalışmalar öngörüyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Dört öncelik alanı, 15 politika ve 45 eylemden oluşan belgeyle Türkiye'nin iş sağlığı ve güvenliği sisteminin daha etkin, denetlenebilir, sürdürülebilir ve önleyici bir yapıya kavuşturulması hedefleniyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "2031 yılı için iki önemli hedef belirlendi"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "2025 yılı verileri esas alınarak 2031 yılı sonuna kadar;"
+      },
+      {
+        "tur": "liste",
+        "maddeler": [
+          "Yüz bin çalışan başına ölümlü iş kazası sıklık oranının **%30 azaltılması,**",
+          "Yüz bin çalışan başına meslek hastalığı ön tanı oranının **%100 artırılması**"
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "hedefleniyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Meslek hastalıklarına ilişkin hedef, hastalıkların daha erken belirlenmesini ve gerekli önlemlerin zamanında alınmasını amaçlıyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "1. 6331 Sayılı İş Sağlığı ve Güvenliği Kanunu yeniden değerlendirilecek"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Yeni politika belgesinin en dikkat çekici başlıklarından birini İSG mevzuatının yeniden yapılandırılması oluşturuyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu başta olmak üzere ilgili mevzuat; teknolojik gelişmeler, değişen çalışma modelleri, uygulamada karşılaşılan sorunlar ve yeni ortaya çıkan riskler doğrultusunda kapsamlı şekilde değerlendirilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Bu kapsamda;"
+      },
+      {
+        "tur": "liste",
+        "maddeler": [
+          "6331 sayılı Kanun'un uygulamadaki etkinliğine ilişkin ihtiyaç analizi yapılacak.",
+          "Sektörlere ve risk faktörlerine özgü düzenleme gerektiren alanlar belirlenecek.",
+          "Uluslararası düzenlemeler ve Avrupa Birliği mevzuatı doğrultusunda uyum çalışmaları yürütülecek.",
+          "Yeni ve esnek çalışma biçimlerinden kaynaklanan İSG ihtiyaçları değerlendirilecek."
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Mevzuatın daha sade, anlaşılır ve uygulanabilir bir yapıya kavuşturulması amaçlanıyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "2. Az tehlikeli mikro işletmeler için yeni İSG hizmet modeli geliştirilecek"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Az tehlikeli sınıfta bulunan mikro ölçekli işletmelere yönelik yeni bir iş sağlığı ve güvenliği hizmet modeli oluşturulması planlanıyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Özellikle küçük işletmelerin İSG hizmetlerine erişiminin kolaylaştırılması ve mevcut hizmet modellerinin uygulamadaki etkinliğinin artırılması hedefleniyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Yeni modelin kapsamı, uygulanma koşulları ve görevlendirme esasları henüz açıklanmış değil. Önümüzdeki dönemde yapılacak çalışmalar ve mevzuat düzenlemeleriyle ayrıntıların netleşmesi bekleniyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "3. OSGB'lerde hizmet kalitesinin artırılmasına yönelik çalışmalar yapılacak"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Mevcut İSG hizmet modellerinin işyerlerindeki etkileri analiz edilecek. Ortak Sağlık ve Güvenlik Birimleri (OSGB) dahil olmak üzere yetkilendirilmiş hizmet sunucularının hizmet kalitesini yükseltmeye yönelik tedbirler geliştirilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Yetkilendirilmiş birimlerin denetim süreçlerinin de iyileştirilmesi planlanıyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Bu çalışmalar sonucunda İSG hizmetlerinin yalnızca yasal görevlendirmelerin yerine getirilmesi açısından değil, işyerlerinde sağladığı somut fayda ve uygulama kalitesi bakımından da daha fazla önem kazanması bekleniyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "4. İSG profesyonellerine yönelik denetimler güçlendirilecek"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İş güvenliği uzmanları, işyeri hekimleri ve diğer İSG profesyonelleri tarafından yürütülen hizmetlerin teftişine ilişkin çalışmalar yapılacak."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Yetkilendirilmiş kuruluşların ve belgelendirilmiş profesyonellerin izleme süreçleri risk esaslı ve standartlaştırılmış bir yaklaşımla yeniden ele alınacak."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Ayrıca işyerlerindeki İSG teftişlerinin kapasitesi geliştirilecek. Az tehlikeli mikro işletmeler için destekleyici rehberlik ve denetim yöntemleri oluşturulacak."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "5. İSG profesyonelleri için dijital eğitim platformu kurulacak"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İş sağlığı ve güvenliği profesyonellerinin mesleki yetkinliklerini geliştirmek amacıyla dijital eğitim ve bilgi paylaşım platformu oluşturulacak."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Platformun sektörel riskler ve mesleki gelişim ihtiyaçları doğrultusunda hazırlanması planlanıyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Böylece İSG profesyonellerinin teknik bilgilere erişiminin kolaylaştırılması ve sürekli mesleki gelişimin desteklenmesi amaçlanıyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "6. İş kazası bildirim sistemi yeniden geliştirilecek"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Kamu ve özel sektör çalışanlarını kapsayan iş kazası bildirim altyapısı iyileştirilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Sosyal Güvenlik Kurumu ve Çalışma ve Sosyal Güvenlik Bakanlığı tarafından yürütülecek çalışmalarla iş kazalarına ilişkin verilerin daha etkin kullanılması hedefleniyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Ayrıca belirlenen sektörlerde meydana gelen ölümlü iş kazalarının kök nedenleri araştırılarak raporlanacak. Kazaların altında yatan teknik, organizasyonel ve diğer nedenlerin belirlenmesi, benzer kazaların önlenmesine yönelik politikaların geliştirilmesine katkı sağlayacak."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "7. Meslek hastalıklarının ön tanı ve kayıt sistemi yeniden düzenlenecek"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Sağlık Bakanlığı ve Sosyal Güvenlik Kurumunun katkılarıyla meslek hastalıklarının ön tanısına ve kayıt altına alınmasına ilişkin sistem geliştirilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Çalışanların mesleki maruziyetlerinden kaynaklanan sağlık sorunlarının erken aşamada tespit edilmesi ve meslek hastalıklarına ilişkin istatistiklerin daha güvenilir hale getirilmesi amaçlanıyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Uluslararası kuruluşlarla veri paylaşımını destekleyecek altyapının oluşturulması da politika belgesinde yer alıyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "8. İSG teşvikleri ve devlet destekleri gözden geçirilecek"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İş sağlığı ve güvenliği alanında uygulanmakta olan teşvik ve destek mekanizmalarının etkinliği analiz edilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Özellikle;"
+      },
+      {
+        "tur": "liste",
+        "maddeler": [
+          "10'dan az çalışanı bulunan tehlikeli ve çok tehlikeli işyerlerine yönelik İSG hizmet desteği,",
+          "10'dan fazla çalışanı bulunan çok tehlikeli işyerlerine yönelik işsizlik sigortası primi işveren payı teşviki"
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "değerlendirmeye alınacak."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Hazırlanacak etki değerlendirme raporuyla mevcut teşviklerin sağladığı faydaların belirlenmesi amaçlanıyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "9. Yüksekte çalışma ve toplu koruma tedbirleri öncelikli olacak"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Ölümlü iş kazalarının önemli nedenlerinden biri olan yüksekten düşmelerin önlenmesi amacıyla toplu koruma sistemlerinin kullanımının yaygınlaştırılması hedefleniyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Toplu koruma ekipmanlarının seçimi, kurulumu, kullanımı ve periyodik kontrollerine ilişkin teknik eğitim ve rehberlik çalışmaları yapılacak."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İnşaat sektörü başta olmak üzere yüksekten düşme riski bulunan işyerlerinde teftiş faaliyetleri bu risk dikkate alınarak planlanacak."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "10. Kimyasal maddelerin güvenli kullanımı için dijital platform oluşturulacak"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İşyerlerinde kullanılan kimyasal maddelere ilişkin güvenli çalışma bilgilerinin yer alacağı dijital bir platform geliştirilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Yüksek riskli kimyasallar için risk yönetimi rehberleri hazırlanacak. Kimyasal maruziyetlerin kaynağında kontrol edilmesi, daha az tehlikeli maddelerle ikame, mühendislik tedbirleri ve uygun kişisel koruyucu donanım kullanımı desteklenecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Mesleki solunum sistemi hastalıklarının önlenmesi amacıyla riskli sektörlerde teknik eğitim ve rehberlik faaliyetleri yürütülecek."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "11. İş ekipmanlarının periyodik kontrollerinde standartlaşma sağlanacak"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İş ekipmanlarının güvenli kullanımına ilişkin önemli çalışmalar gerçekleştirilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Bu kapsamda;"
+      },
+      {
+        "tur": "liste",
+        "maddeler": [
+          "Belirlenen iş ekipmanları için ortak periyodik kontrol rapor formatları hazırlanacak.",
+          "Teknik kontrol kriterlerini açıklayan dokümanlar geliştirilecek.",
+          "Ekipmanların güvenli kurulumu, kullanımı ve bakımı konusunda rehberlik yapılacak.",
+          "Periyodik kontrol yapmaya yetkili kişilerin teknik bilgi ve uygulama yeterlilikleri geliştirilecek."
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Periyodik kontrollerde uygulama farklılıklarının azaltılması ve kontrol hizmetlerinin niteliğinin yükseltilmesi hedefleniyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "12. Madencilik sektöründe İSG mevzuatı gözden geçirilecek"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Madencilik sektöründeki mevcut iş sağlığı ve güvenliği koşulları analiz edilerek geliştirilmesi gereken alanlar belirlenecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Maden türleri ve üretim yöntemleri dikkate alınarak sektöre ilişkin İSG mevzuatı yeniden değerlendirilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İşverenlere ve çalışanlara yönelik teknik eğitimler düzenlenerek risk yönetimi, sağlık gözetimi ve acil durumlara müdahale kapasitelerinin geliştirilmesi amaçlanıyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "13. Ulaştırma sektöründe iş kazalarının önlenmesine yönelik çalışmalar yapılacak"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Ulaştırma sektöründe meydana gelen iş kazalarının, özellikle çalışan sürücülerin karıştığı trafik kazalarının azaltılması hedefleniyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Sektörel değerlendirme raporları hazırlanacak; işverenlere ve çalışanlara yönelik teknik destek, rehberlik ve bilgilendirme faaliyetleri gerçekleştirilecek."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "14. Yangın güvenliği, risk değerlendirmeleri ve acil durum planları gözden geçirilecek"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Politika belgesinde yangın ve patlamaların önlenmesi ayrı bir çalışma alanı olarak ele alınıyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Özellikle;"
+      },
+      {
+        "tur": "liste",
+        "maddeler": [
+          "Yurtlar,",
+          "Hastaneler,",
+          "Eğitim kurumları,",
+          "Oteller ve konaklama tesisleri,",
+          "Alışveriş merkezleri,",
+          "İş hanları,",
+          "Diğer ortak kullanımlı işyerleri"
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "hedeflenen eğitim ve rehberlik çalışmalarının kapsamında bulunuyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Bu işyerlerinde yangın ve patlama risklerine ilişkin risk değerlendirmeleri ile acil durum planlarının yeniden ele alınmasını destekleyen faaliyetler yürütülecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Ortak kullanım alanlarında yangın risklerinin yönetilmesi ve acil durum hazırlıklarının etkinliğinin artırılması öncelikli konular arasında yer alacak."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "15. Ruhsatlandırma ve yetkilendirme süreçlerinde İSG kriterleri değerlendirilecek"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Kamu kurumları tarafından gerçekleştirilen ruhsatlandırma ve yetkilendirme işlemlerinde iş sağlığı ve güvenliği kriterlerinin dikkate alınmasına yönelik çalışmalar yürütülecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Bu politika, İSG koşullarının işletmelerin faaliyet izinleri bakımından daha önemli bir değerlendirme unsuru haline gelmesinin önünü açabilecek nitelikte."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Ancak hangi ruhsatların kapsama alınacağı ve hangi kriterlerin aranacağı henüz belirlenmiş değil."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "16. Organize Sanayi Bölgelerinin İSG sorumlulukları geliştirilecek"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Organize Sanayi Bölgeleri (OSB) yönetimlerinin iş sağlığı ve güvenliği sistemindeki görevleri ve sorumlulukları tanımlanacak."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "OSB yönetimleri ile küçük ve orta ölçekli işletmeler arasındaki İSG iş birlikleri güçlendirilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Bunun yanında İSG alanındaki kamu kurumlarının ve diğer paydaşların görev dağılımları incelenerek kurumsal yetki çatışmalarının ve görev boşluklarının giderilmesine yönelik çalışmalar gerçekleştirilecek."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "17. İş sağlığı ve güvenliği eğitimi okul öncesinden başlayacak"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İş sağlığı ve güvenliği kültürünün toplumun tamamına yayılması amacıyla eğitim sisteminde de önemli adımlar atılması planlanıyor."
+      },
+      {
+        "tur": "liste",
+        "maddeler": [
+          "Okul öncesi ve ilkokul öğrencileri için yaşlarına uygun güvenlik etkinlikleri düzenlenecek.",
+          "İlkokul ve ortaöğretim programlarına İSG kazanımları entegre edilecek.",
+          "Mesleki ve teknik eğitim kurumları için atölyelere özgü güvenli çalışma rehberleri hazırlanacak.",
+          "Usta öğreticilere yönelik eğitim programları geliştirilecek.",
+          "Mesleki eğitim öğrencilerine işletmelerde eğitime başlamadan önce zorunlu İSG eğitimi verilmesi sağlanacak.",
+          "Üniversitelerde İSG derslerinin yaygınlaştırılmasına yönelik çalışmalar yapılacak."
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Ayrıca yıl boyunca farkındalık kampanyaları, uluslararası konferanslar ve İSG Haftası etkinlikleri gerçekleştirilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Çalışanların ve işverenlerin yasal hak ve sorumlulukları hakkında bilinçlendirilmesi, teknik eğitimlerin yaygınlaştırılması ve başarılı işyeri uygulamalarının paylaşılması da hedefleniyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "İşverenleri ve İSG profesyonellerini nasıl bir dönem bekliyor?"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "2027–2031 Ulusal İSG Politika Belgesi, önümüzdeki beş yıllık süreçte iş sağlığı ve güvenliği uygulamalarında önemli değişikliklerin gündeme gelebileceğini gösteriyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Özellikle OSGB hizmet kalitesi, İSG profesyonellerinin denetimi, yeni hizmet modelleri, risk değerlendirmeleri, acil durum planları, sağlık gözetimi ve periyodik kontrol uygulamaları yakından takip edilmesi gereken konular arasında bulunuyor."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Politika belgesinin uygulama sonuçları yıllık olarak izlenecek ve Ulusal İş Sağlığı ve Güvenliği Konseyi tarafından değerlendirilecek."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "**Politika belgesinde belirtilen hedef ve eylemler, tek başına yeni bir işveren yükümlülüğünün yürürlüğe girdiği anlamına gelmiyor.** Yeni yükümlülüklerin kapsamı, ilerleyen dönemde yayımlanacak kanun, yönetmelik ve diğer düzenlemelerle netleşecek."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027–2031)",
+        "url": "https://www.csgb.gov.tr/Media/iwpoc5bg/politika-belgesi-2027-2031-ciltsiz-tablo.pdf"
+      },
+      {
+        "ad": "28 Aralık 2026 Tarihli ve 33474 Sayılı Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228.pdf#page=46"
+      }
+    ],
+    "sira": 12,
+    "id": "k7v"
+  },
+  {
     "baslik": "İmalat Sektöründe 5 Puanlık SGK Prim İndirimi 2027 Yılı Sonuna Kadar Uzatıldı",
     "tarih": "2026-12-24",
     "bilgiler": [
