@@ -1,5 +1,186 @@
 [
   {
+    "baslik": "İşyerlerinde Acil Durumlar Hakkında Yönetmelikte Değişiklik",
+    "tarih": "2026-12-31",
+    "bilgiler": [
+      {
+        "etiket": "Resmî Gazete Sayısı",
+        "deger": "33477"
+      },
+      {
+        "etiket": "Yürürlük Tarihi",
+        "deger": "31.12.2026"
+      },
+      {
+        "etiket": "Yayımlayan Kurum",
+        "deger": "Çalışma ve Sosyal Güvenlik Bakanlığı"
+      }
+    ],
+    "icerik": [
+      {
+        "tur": "paragraf",
+        "metin": "Çalışma ve Sosyal Güvenlik Bakanlığı tarafından yayımlanan yönetmelik değişikliğiyle işyerlerinde acil durum planlarının hazırlanması, acil durum ekipmanlarının bulundurulması ve tatbikatların gerçekleştirilmesine ilişkin yeni düzenlemeler yapıldı. Özellikle yangın dışındaki acil durum tatbikatlarının planlanması ve taşınabilir otomatik şok cihazının (OED) işyerlerinde bulundurulması öne çıkıyor."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Madde 4 – Tanımlar"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Toplanma yerinin, acil durumdan kaynaklanan tehlikelerden yeterince uzakta, çalışan sayısını karşılayacak kapasitede ve belirgin biçimde işaretlenmiş olması gerektiği tanıma eklendi. Acil durum ekipmanı ve taşınabilir otomatik şok cihazı (OED) kavramları da tanımlandı."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Madde 5 – İşverenin yükümlülükleri"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Birinci fıkraya (h), (ı) ve (i) bentleri eklendi."
+      },
+      {
+        "tur": "liste",
+        "numarali": false,
+        "maddeler": [
+          "Acil durum ekipmanı kullanıma hazır tutulacak, gerekli bakım ve kontrolleri zamanında yapılacak, erişimi engellenmeyecek.",
+          "100 ve daha fazla çalışanı bulunan işyerleri için OED bulundurma ve cihazı acil durum planına dahil etme yükümlülüğü getirildi. Uygulama, Geçici Madde 4’teki takvime göre başlayacak.",
+          "Patlayıcı ortam riski bulunan yerlerde ve madenlerin yer altı çalışma alanlarında OED bulundurulması ve kullanılması yasak; bu işyerlerinde cihaz, patlayıcı ortam riski olmayan güvenli bir alana yerleştirilecek.",
+          "OED için 9 Aralık 2025 tarihli ve 33102 sayılı Resmî Gazete’de yayımlanan Taşınabilir Otomatik Şok Cihazı Hakkında Yönetmelik uygulanacak."
+        ]
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Madde 8 – Acil durumların belirlenmesi"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İkinci fıkra eklendi. İşyerinde ortaya çıkması muhtemel acil durumlar önem ve önceliklerine göre sıralanacak; hazırlık çalışmaları bu doğrultuda yürütülecek."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Madde 9 – Önleyici ve sınırlandırıcı tedbirler"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Birinci fıkra değiştirildi. İşveren, belirlenen acil durumların her biri için zararları önleyecek ve etkilerini sınırlandıracak tedbirleri ayrı ayrı belirleyip uygulayacak."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Madde 10 – Acil durum müdahale ve tahliye yöntemleri"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Üçüncü fıkraya eklenen hükümle müdahale ve tahliye sırasında kullanılacak uyarı ve yönlendirme işaretlerinin Sağlık ve Güvenlik İşaretleri Yönetmeliği’ne uygun yerleştirilmesi gerektiği belirtildi."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Madde 12 – Dokümantasyon"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Birinci fıkranın (f) bendinin (2) numaralı alt bendi değiştirildi. Tahliye planında ilk yardım malzemeleriyle birlikte, mevcutsa OED’nin konumu da gösterilecek."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Madde 13 – Tatbikat"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Tatbikatların yapılma sıklığı ve kapsamı yeniden düzenlendi. Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliği kapsamındaki işyerlerinde ilgili özel yönetmelik uygulanmaya devam edecek. Diğer işyerleri için;"
+      },
+      {
+        "tur": "liste",
+        "numarali": false,
+        "maddeler": [
+          "**Yangın:** Her yıl en az bir tatbikat.",
+          "**Çok tehlikeli işyerleri:** Belirlenen diğer her acil durum için en geç 2 yılda bir ilave tatbikat.",
+          "**Tehlikeli işyerleri:** Belirlenen diğer her acil durum için en geç 4 yılda bir ilave tatbikat.",
+          "**Az tehlikeli işyerleri:** Belirlenen diğer her acil durum için en geç 6 yılda bir ilave tatbikat."
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Birden fazla acil durumu kapsayan bütünleşik tatbikatlar yapılabilecek. Birinci fıkradaki süre atfı da yeni düzenlemeye uygun hale getirildi. Örneğin tehlikeli sınıftaki bir işyerinde yangın tatbikatı her yıl yapılırken, belirlenmiş deprem ve kimyasal sızıntı gibi diğer acil durumların her biri dört yıllık süreyi aşmayacak şekilde tatbikat planına dahil edilmelidir."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Madde 17 – Birden fazla işveren olması durumunda acil durum planları"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İkinci fıkraya eklenen hüküm uyarınca iş merkezleri, iş hanları, sanayi bölgeleri ve sitelerde yönetim, acil durumların komşu işyerleri üzerindeki muhtemel etkilerini de dikkate alarak koordinasyonu sağlayacak."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Geçici Madde 4 – OED zorunluluğunun başlangıç tarihleri"
+      },
+      {
+        "tur": "liste",
+        "numarali": false,
+        "maddeler": [
+          "500 ve daha fazla çalışan: **01.01.2027**",
+          "200–499 çalışan: **01.01.2028**",
+          "100–199 çalışan: **01.01.2029**"
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Bu tarihler, acil durum yönetmeliğine eklenen çalışan sayısına bağlı yükümlülüğün başlangıcıdır. Sağlık Bakanlığının 2025 tarihli OED Yönetmeliği ve Ek-1’indeki diğer yer ve kapsam koşulları ayrıca dikkate alınmalıdır. Cihazın yetkili tıbbi cihaz satış merkezinden temin edilmesi, Ürün Takip Sistemi kaydı, OED-Net ile uyumluluğu ve satın alındıktan itibaren 30 gün içinde OED-Net kaydı gibi şartlar da ilgili yönetmelikte düzenlenmiştir."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Geçici Madde 5 – Mevcut planlar ve tatbikatlar"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Yayımdan önce hazırlanmış acil durum planları, bir yıllık süre içinde yeni hükümlere göre gözden geçirilerek güncellenecek. Daha önce yapılmış tatbikatlar kendi mevcut geçerlilik dönemleri dolana kadar geçerli olacak."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "EK-1 – Acil Durum Planı Formu"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Örnek form yenilendi. Yeni formun 9. bölümünde işyerinin acil durum ekipmanlarının listesi, 10. bölümünde ise acil durum türüne ve planlanan yıla göre tatbikat planı yer alıyor. Formdaki yenileme periyotları, tehlike sınıfına göre 2, 4 ve 6 yıllık süreleri gösteriyor. Yeni form, Resmî Gazete’de yayımlanan yönetmelik ekinden incelenebilir."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Yürürlüğe Giriş Tarihi"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Değişiklik 31.12.2026 tarihinde yürürlüğe girdi. OED için belirtilen kademeli geçiş tarihleri ve mevcut planların bir yıllık revizyon süresi saklıdır."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "İşyerlerinde Acil Durumlar Hakkında Yönetmelikte Değişiklik – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16.htm"
+      },
+      {
+        "ad": "Yeni EK-1 Acil Durum Planı Formu (PDF)",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16-1.pdf"
+      },
+      {
+        "ad": "Taşınabilir Otomatik Şok Cihazı Hakkında Yönetmelik",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2025/12/20251209-9.htm"
+      }
+    ],
+    "sira": 13,
+    "id": "a3d"
+  },
+  {
     "baslik": "İş Sağlığı ve Güvenliğinde Yeni Dönem: 2027–2031 Ulusal İSG Politika Belgesi Yayımlandı",
     "tarih": "2026-12-28",
     "bilgiler": [
