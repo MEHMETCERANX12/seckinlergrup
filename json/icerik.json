@@ -1,5 +1,258 @@
 [
   {
+    "baslik": "2027 Ücret Bordrolarında Vergi Dilimleri, Yemek ve Yol İstisnaları Değişti",
+    "tarih": "2026-12-31",
+    "bilgiler": [
+      {
+        "etiket": "Resmî Gazete Sayısı",
+        "deger": "33477 (5. Mükerrer)"
+      },
+      {
+        "etiket": "Tebliğ",
+        "deger": "Gelir Vergisi Genel Tebliği (Seri No: 337)"
+      },
+      {
+        "etiket": "Yürürlük Tarihi",
+        "deger": "01.01.2027"
+      },
+      {
+        "etiket": "Yayımlayan Kurum",
+        "deger": "Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)"
+      }
+    ],
+    "icerik": [
+      {
+        "tur": "paragraf",
+        "metin": "Hazine ve Maliye Bakanlığı tarafından yayımlanan 337 Seri No’lu Gelir Vergisi Genel Tebliği ile 2027 yılında ücret bordrolarında uygulanacak gelir vergisi dilimleri, yemek ve ulaşım bedeli istisnaları ile engellilik indirimi tutarları yeniden belirlendi. Yeni tutarlar 1 Ocak 2027 itibarıyla geçerli olacak."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Tebliğin 3. maddesi kapsamında, 2026 yılı için belirlenen %27,83 yeniden değerleme oranı ve mevzuattaki yuvarlama esasları dikkate alınarak parasal sınırlar artırıldı. Gelir vergisi oranları ise değişmedi."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "1. 2027 Yılı Ücret Gelirlerinde Gelir Vergisi Dilimleri"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Gelir Vergisi Kanunu’nun 103. maddesi uyarınca ücret gelirlerinde uygulanacak artan oranlı tarifenin dilim sınırları aşağıdaki şekilde güncellendi."
+      },
+      {
+        "tur": "tablo",
+        "sutunlar": [
+          "Vergi oranı",
+          "2026 yılı üst sınırı",
+          "2027 yılı üst sınırı"
+        ],
+        "satirlar": [
+          [
+            "%15",
+            "190.000 TL",
+            "240.000 TL"
+          ],
+          [
+            "%20",
+            "400.000 TL",
+            "500.000 TL"
+          ],
+          [
+            "%27",
+            "1.500.000 TL",
+            "1.900.000 TL"
+          ],
+          [
+            "%35",
+            "5.300.000 TL",
+            "6.700.000 TL"
+          ],
+          [
+            "%40",
+            "5.300.000 TL üzeri",
+            "6.700.000 TL üzeri"
+          ]
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Tablodaki tutarlar aylık brüt maaşı değil, ücret üzerinden hesaplanan kümülatif gelir vergisi matrahının sınırlarını ifade eder. Üst vergi dilimine geçildiğinde gelirin tamamı yeni orandan vergilendirilmez; yalnızca ilgili sınırı aşan matrah için daha yüksek oran uygulanır."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Örneğin 2027 yılı içinde kümülatif ücret vergisi matrahı 250.000 TL’ye ulaşan bir çalışanın tarife üzerinden hesaplanan vergisi, ilk 240.000 TL için 36.000 TL ve kalan 10.000 TL için 2.000 TL olmak üzere toplam 38.000 TL’dir. Bu tutar, asgari ücret istisnası ve ilgili diğer mahsuplar uygulanmadan önceki örnek tarife hesabıdır; tek bir ayda kesilecek vergi tutarı değildir."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Asgari ücrete ilişkin gelir vergisi istisnası yürürlüktedir. Ücretlinin vergi dilimi belirlenirken kümülatif matrah izlenir; asgari ücrete isabet eden gelir vergisi istisnası ilgili kurallara göre hesaplanan vergiden düşülür. Prim, ikramiye ve fazla mesai gibi ücret niteliğindeki ödemeler de vergilendirmede dikkate alınır."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "2. Günlük Yemek Bedeli Gelir Vergisi İstisnası 380 TL Oldu"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Gelir Vergisi Kanunu’nun 23/8. maddesi kapsamında işyerinde veya eklentilerinde yemek verilmeyen çalışanlara fiilen çalıştıkları günler için sağlanan yemek bedelinin gelir vergisinden istisna edilen günlük sınırı 300 TL’den 380 TL’ye yükseltildi."
+      },
+      {
+        "tur": "tablo",
+        "sutunlar": [
+          "Uygulama",
+          "2026",
+          "2027"
+        ],
+        "satirlar": [
+          [
+            "Günlük istisna",
+            "300 TL",
+            "380 TL"
+          ],
+          [
+            "22 fiilî çalışma günü için örnek istisna",
+            "6.600 TL",
+            "8.360 TL"
+          ]
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İşyerinde yemek sunulmaması halinde, şartları sağlayan yemek kartı, yemek çeki veya nakit yemek bedeli uygulamasında günlük sınır dikkate alınır. Örneğin fiilen 22 gün çalışan bir personele günde 450 TL yemek bedeli nakit olarak ödenirse 8.360 TL gelir vergisinden istisna edilir; kalan 1.540 TL ücret olarak vergilendirilir."
+      },
+      {
+        "tur": "paragraf",
+        "metin": "İşyerinde veya eklentilerinde doğrudan yemek verilmesi halinde, sağlanan bu menfaat için günlük nakit yemek bedeli sınırından farklı olan mevcut istisna hükmü uygulanır."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "3. Günlük Ulaşım Bedeli Gelir Vergisi İstisnası 200 TL Oldu"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Gelir Vergisi Kanunu’nun 23/10. maddesi kapsamında, işverenin taşıma hizmeti sağlamadığı durumlarda çalışanların işe gidiş ve gelişleri için sağlanan ulaşım menfaatlerinde günlük gelir vergisi istisnası 158 TL’den 200 TL’ye yükseltildi."
+      },
+      {
+        "tur": "tablo",
+        "sutunlar": [
+          "Uygulama",
+          "2026",
+          "2027"
+        ],
+        "satirlar": [
+          [
+            "Günlük istisna",
+            "158 TL",
+            "200 TL"
+          ],
+          [
+            "22 fiilî çalışma günü için örnek istisna",
+            "3.476 TL",
+            "4.400 TL"
+          ]
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Ulaşım istisnasının uygulanabilmesi için ödeme, fiilen çalışılan günlere ilişkin olmalı ve toplu taşıma kartı, bileti veya bu amaçla kullanılan ödeme araçlarının sağlanması şeklinde yapılmalıdır. Çalışana doğrudan nakit yol parası ödenmesi, bu istisnadan yararlanmak için yeterli değildir. İşveren tarafından servis hizmeti sağlanması halinde ise toplu taşıma giderlerine ilişkin mevcut istisna hükümleri dikkate alınır."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "4. Engellilik İndirimi Tutarları Artırıldı"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Gelir Vergisi Kanunu’nun 31. maddesi uyarınca engellilik indiriminden yararlanma şartlarını sağlayan çalışanların gelir vergisi matrahından düşülecek aylık tutarlar yeniden belirlendi."
+      },
+      {
+        "tur": "tablo",
+        "sutunlar": [
+          "Engellilik derecesi",
+          "2026 aylık indirim",
+          "2027 aylık indirim"
+        ],
+        "satirlar": [
+          [
+            "1. derece (en az %80 çalışma gücü kaybı)",
+            "12.000 TL",
+            "15.000 TL"
+          ],
+          [
+            "2. derece (en az %60 çalışma gücü kaybı)",
+            "7.000 TL",
+            "8.900 TL"
+          ],
+          [
+            "3. derece (en az %40 çalışma gücü kaybı)",
+            "3.000 TL",
+            "3.800 TL"
+          ]
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Bu tutarlar çalışana ödenen ek ücret veya doğrudan vergi iadesi değildir. Vergi matrahına uygulanan indirimlerdir; çalışanın vergi yüküne etkisi, matrahına, vergi dilimine ve yararlandığı diğer istisnalara göre değişir. İlgili şartları taşıyan ve bakmakla yükümlü olduğu engelli kişi bulunan ücretliler de engellilik indiriminden yararlanabilir."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "5. İşverenler Bordrolarda Nelere Dikkat Etmeli?"
+      },
+      {
+        "tur": "liste",
+        "numarali": false,
+        "maddeler": [
+          "2027 yılı için bordro yazılımlarındaki gelir vergisi tarife sınırları ve istisna tutarları güncellenmeli.",
+          "Yemek ve yol ödemelerinde fiilî çalışma günleri, ödeme şekli ve istisna şartları dikkate alınmalı.",
+          "Engellilik indirimi uygulanan çalışanlar için yeni aylık tutarlar esas alınmalı.",
+          "Kümülatif vergi matrahı, asgari ücret istisnası ve ücret niteliğindeki ek ödemeler birlikte değerlendirilerek gelir vergisi hesabı yapılmalı.",
+          "Yemek ve ulaşım ödemelerinin gelir vergisi istisnaları ile SGK prime esas kazanç istisnaları ayrı kurallara tabidir. SGK parametreleri bu tebliğdeki tutarlara göre otomatik olarak değiştirilmemeli."
+        ]
+      },
+      {
+        "tur": "paragraf",
+        "metin": "380 TL yemek ve 200 TL ulaşım bedeli, işverenin çalışanlarına her gün ödemesi zorunlu olan asgari tutarlar değildir. Bunlar, ilgili şartlar sağlandığında gelir vergisi istisnası kapsamında değerlendirilebilecek günlük sınırlardır. İş sözleşmesi, toplu iş sözleşmesi ve mevcut işyeri uygulamalarından doğan haklar ayrıca dikkate alınmalıdır."
+      },
+      {
+        "tur": "baslik",
+        "duzey": 2,
+        "metin": "Yürürlüğe Giriş Tarihi"
+      },
+      {
+        "tur": "paragraf",
+        "metin": "Gelir Vergisi Genel Tebliği’nin 6. maddesi uyarınca yeni düzenleme 01.01.2027 tarihinde yürürlüğe girdi. 2027 yılı ücret bordrolarında yeni tarife ve istisna tutarları uygulanacak."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Gelir Vergisi Genel Tebliği (Seri No: 337) – Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf"
+      },
+      {
+        "ad": "Gelir Vergisi Genel Tebliği (Seri No: 332) – 2026 yılı karşılaştırma tutarları",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2025/12/20251231M5-30.pdf"
+      },
+      {
+        "ad": "Gelir İdaresi Başkanlığı – Ücret Geliri",
+        "url": "https://istanbul.gib.gov.tr/vergi-konulari/1_bireysel/11_ucret_geliri/11"
+      },
+      {
+        "ad": "Gelir İdaresi Başkanlığı – Yemek bedeli istisnasının uygulama esasları",
+        "url": "https://gib.gov.tr/mevzuat/kanun/433/teblig/6667"
+      },
+      {
+        "ad": "Gelir İdaresi Başkanlığı – Ulaşım bedeli istisnasının uygulama esasları",
+        "url": "https://gib.gov.tr/mevzuat/kanun/433/teblig/6679"
+      },
+      {
+        "ad": "Gelir İdaresi Başkanlığı – Engelliler İçin Vergi Avantajları",
+        "url": "https://sinop.gib.gov.tr/vergi-konulari/1_bireysel/8_engelliler_icin_vergi_avantajlari/8"
+      }
+    ],
+    "sira": 14,
+    "id": "v7b"
+  },
+  {
     "baslik": "İşyerlerinde Acil Durumlar Hakkında Yönetmelikte Değişiklik",
     "tarih": "2026-12-31",
     "bilgiler": [
